@@ -220,3 +220,4 @@ These are intentionally **out of scope for the 1-day build** but would naturally
 ## License
 
 MIT (or whatever you prefer for a learning project).
+# SignalOps

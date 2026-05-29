@@ -1,0 +1,17 @@
+# Real secrets live in .env -- never commit
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/

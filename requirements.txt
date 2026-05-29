@@ -1,0 +1,17 @@
+# Web framework + ASGI server
+fastapi>=0.115,<0.120
+uvicorn[standard]>=0.32,<0.40
+
+# Database (sync ORM + Postgres driver)
+SQLAlchemy>=2.0,<2.1
+psycopg2-binary>=2.9,<3.0
+
+# Config loaded from .env / env vars
+pydantic>=2.9,<3.0
+pydantic-settings>=2.6,<3.0
+
+# Structured JSON logging
+structlog>=24.4,<26
+
+# Prometheus metrics endpoint (one-line integration)
+prometheus-fastapi-instrumentator>=7.0,<8.0
